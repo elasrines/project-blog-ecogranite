@@ -180,7 +180,7 @@ function App() {
           <article className="hero-stat">
             <strong>Input</strong>
             <p>
-              RPM, speed, MAF, fuel consumption..
+              RPM, speed, MAF, fuel consumption, airflow, throttle position..
             </p>
           </article>
 
