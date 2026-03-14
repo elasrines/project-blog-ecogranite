@@ -273,15 +273,6 @@ function App() {
               </a>
             </article>
 
-            <article className="card">
-              <h2>Nice extras to add later</h2>
-              <ul>
-                <li>A final report or PDF link.</li>
-                <li>Screenshots of the dashboard and charts.</li>
-                <li>A small architecture diagram.</li>
-                <li>A short timeline of milestones and deliverables.</li>
-              </ul>
-            </article>
           </section>
         )}
 
